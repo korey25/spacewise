@@ -1,0 +1,23 @@
+# --- Python virtual environment (rebuild with: pip install -r requirements.txt) ---
+.venv/
+venv/
+
+# --- Python's auto-generated cache files ---
+__pycache__/
+*.pyc
+
+# --- Raw data: re-downloadable, large, not ours to redistribute ---
+data/raw/*
+!data/raw/.gitkeep
+
+# --- Secrets and local settings ---
+.env
+.streamlit/secrets.toml
+
+# --- Mac / editor junk ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- Jupyter notebook autosaves ---
+.ipynb_checkpoints/
